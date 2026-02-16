@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Stich - Reverse Auction Real Estate Platform (Alpha)
+
+This is the Alpha version of the Stich Reverse Auction Platform, a Next.js application designed to facilitate real estate transactions through a reverse auction mechanism.
+
+## Features (Alpha)
+
+- **Landing Page**: Visually striking hero section, educational content, featured auctions.
+- **Browse Properties**: View active auctions with real-time price updates (simulated).
+- **Property Details**: Detailed view with image gallery, specs, and auction console.
+- **Buyer Dashboard**: Track active bids and watchlist.
+- **Seller Dashboard**: Manage listings and view analytics.
+- **Mock Interactions**: Simulate EMD payment and winning an auction.
+
+## Tech Stack
+
+- **Framework**: Next.js 14+ (App Router)
+- **Styling**: Tailwind CSS (v4) with custom "premium" theme.
+- **Language**: TypeScript.
+- **Icons**: Lucide React.
+- **Animation**: Framer Motion.
 
 ## Getting Started
 
-First, run the development server:
+1.  **Install Dependencies**:
+    ```bash
+    npm install
+    ```
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+2.  **Run Development Server**:
+    ```bash
+    npm run dev
+    ```
+    Open [http://localhost:3000](http://localhost:3000) with your browser.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deployment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Deploy to Netlify
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project is configured for easy deployment on Netlify.
 
-## Learn More
+1.  **Push to GitHub**: Initialize a git repository and push this code.
+2.  **Import to Netlify**:
+    - Log in to Netlify.
+    - Click "Add new site" -> "Import an existing project".
+    - Select your GitHub repository.
+3.  **Configure Build**:
+    - Build command: `npm run build`
+    - Publish directory: `.next`
+    - (Optional) The included `netlify.toml` should handle most settings automatically.
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/app`: Application routes (Next.js App Router).
+- `src/components`: Reusable UI components.
+- `src/lib`: Utility functions and mock data.
